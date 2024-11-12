@@ -1,5 +1,8 @@
+REQUISITOS FUNCIONALES:
+![image](https://github.com/user-attachments/assets/7af5753d-52f8-4911-97e2-f6f82e54e690)
+REQUISITOS NO FUNCIONALES:
+![image](https://github.com/user-attachments/assets/be50404c-868e-4655-bf35-534004baa444)
 
-![image](https://github.com/user-attachments/assets/73407ef4-d859-42a5-bf13-d6e0a2ec9550)
 
 
 
