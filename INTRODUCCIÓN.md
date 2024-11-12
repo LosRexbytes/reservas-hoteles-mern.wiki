@@ -1,4 +1,4 @@
-INTRODUCCIÓN:
+
 
 El Sistema de Reservas ha sido diseñado específicamente para el Hotel Risueños, con el objetivo de optimizar la experiencia tanto de los clientes como del administrador del hotel. Además de las funcionalidades orientadas a los huéspedes, el sistema contará con un panel de administración que permitirá al administrador gestionar las reservas, visualizar el estado de las habitaciones en tiempo real, y acceder a información detallada sobre los usuarios registrados. Este enfoque integral facilitará una gestión eficiente y mejorará la satisfacción de los clientes.
 
